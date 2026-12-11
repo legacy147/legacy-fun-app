@@ -72,7 +72,7 @@ body {
     position: fixed;
     pointer-events: none;
     z-index: 9998;
-    transition: transform 0.1s, width 0.3s, height 0.3s; /* Smoother transition */
+    transition: transform 0.1s, width 0.3s, height 0.3s;
     left: 0; 
     top: 0;
     transform: translate(-50%, -50%);
